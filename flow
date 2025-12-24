@@ -1,0 +1,4 @@
+terraform init   → plugins download
+terraform plan   → preview changes
+terraform apply  → infra create
+terraform destroy → infra delete
